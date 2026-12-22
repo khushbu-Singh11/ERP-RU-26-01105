@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,#dceafe,#f6eaff);font-family:Arial,sans-serif;color:#24334a}
+.student-card{width:min(100%,430px);padding:30px;text-align:center;background:#fff;border:2px solid #d7e2f1;border-radius:18px;box-shadow:0 12px 30px #25385820;transition:transform .25s,box-shadow .25s}
+.student-card:hover{transform:translateY(-7px);box-shadow:0 18px 38px #25385830}
+.avatar{width:94px;height:94px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:#244d7c;color:white;font-size:30px;font-weight:bold;border:5px solid #e5effb}
+h1{font-size:24px;margin:8px 0;color:#173d68}.course{font-weight:bold;color:#526b89}.university{font-size:14px;color:#66758a}
+.details{text-align:left;margin:22px 0;padding:15px;background:#f4f7fb;border-radius:10px;font-size:14px;line-height:1.5}
+.tag{display:inline-block;padding:7px 14px;border-radius:20px;background:#e4efff;color:#204c7e;font-size:13px;font-weight:bold}
+@media(max-width:480px){.student-card{padding:22px}.student-card h1{font-size:21px}.details{font-size:13px}}
