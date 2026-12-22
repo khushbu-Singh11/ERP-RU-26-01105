@@ -1,0 +1,21 @@
+{
+  "name": "Khushbu Kumari Singh",
+  "course": "B.Tech – Computer Science and Engineering (AI & ML)",
+  "about": "I am Khushbu Kumari Singh, a B.Tech CSE (AI & ML) student at Rungta International Skills University, Bhilai. I am interested in programming, web development, and exploring artificial intelligence and machine learning.",
+  "education": [
+    "Secondary Education",
+    "Higher Secondary Education",
+    "B.Tech – CSE (AI & ML) – Pursuing"
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python (Learning)",
+    "Problem Solving"
+  ],
+  "contact": {
+    "email": "khushbu.kumari.singh@rungta.org",
+    "phone": "9893513577"
+  }
+}
